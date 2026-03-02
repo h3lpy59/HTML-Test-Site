@@ -1,0 +1,18 @@
+body{
+  padding: 25px;
+}
+.title {
+	color: #5C6AC6;
+}
+.text {
+	color: #000000;
+  font-size: 23px;
+}
+.breadtext {
+	color: #000000;
+  font-size: 20px;
+}
+.endtext {
+	color: #000000;
+  font-size: 17px;
+}
